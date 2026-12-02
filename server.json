@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tidybytetools/schema-guess-lite",
+  "title": "schema-guess-lite",
+  "description": "Free: sample JSON, JSON Lines or CSV to JSON Schema, Pydantic and TypedDict. First 50 records. Local, no AI.",
+  "repository": {
+    "url": "https://github.com/tidybytetools/schema-guess-lite",
+    "source": "github"
+  },
+  "websiteUrl": "https://tidybytetools.com/tools/json-schema-generator/",
+  "version": "0.1.0",
+  "icons": [
+    {
+      "src": "https://tidybytetools.com/assets/img/mark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "schema-guess-lite",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp",
+          "description": "Starts the MCP server instead of the command-line tool."
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Tidy Byte Tools",
+      "pricing": "free",
+      "catalog": "https://tidybytetools.com/tools.json"
+    }
+  }
+}
