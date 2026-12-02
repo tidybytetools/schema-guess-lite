@@ -55,6 +55,9 @@ Plain code, not AI, so the same samples always give the same answer. Runs on you
 
 Also searched as: json to json schema, json to pydantic model, generate schema from sample data, csv to json schema, infer json schema
 
+<!-- mcp-name: io.github.tidybytetools/schema-guess-lite -->
+<!-- mcp-name: com.tidybytetools/schema-guess-lite -->
+
 ## Install
 
 ```
