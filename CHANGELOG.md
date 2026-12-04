@@ -2,6 +2,11 @@
 
 What changed in schema-guess-lite, newest first.
 
+## 0.1.1 - 2026-12-04
+
+- Shorter MCP Registry description (the registry allows 100 characters), so this release also appears in the official MCP Registry. No code changes.
+- The release workflow now checks the server.json description length before publishing to PyPI.
+
 ## 0.1.0 - 2026-12-02
 
 - First release.

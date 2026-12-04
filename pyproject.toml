@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "schema-guess-lite"
-version = "0.1.0"
+version = "0.1.1"
 description = "Turn sample JSON, JSON Lines or CSV into a JSON Schema, Pydantic and TypedDict. CLI and MCP server. Runs locally."
 readme = "README.md"
 license = "MIT"

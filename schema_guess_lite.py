@@ -15,7 +15,7 @@ import keyword
 import re
 from collections import OrderedDict
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 PRO_URL = "https://tidybytetools.com/tools/json-schema-generator/"
 MAX_RECORDS = 50
 
