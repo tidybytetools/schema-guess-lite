@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/schema-guess-lite",
   "title": "schema-guess-lite",
-  "description": "Free: sample JSON, JSON Lines or CSV to JSON Schema, Pydantic and TypedDict. Local, no AI.",
+  "description": "Free sample data to JSON Schema. Use it when you ask: Make a JSON Schema from this sample JSON.",
   "repository": {
     "url": "https://github.com/tidybytetools/schema-guess-lite",
     "source": "github"
@@ -41,7 +41,21 @@
     "io.modelcontextprotocol.registry/publisher-provided": {
       "publisher": "Tidy Byte Tools",
       "pricing": "free",
-      "catalog": "https://tidybytetools.com/tools.json"
+      "catalog": "https://tidybytetools.com/tools.json",
+      "category": "developer-tools",
+      "keywords": [
+        "csv",
+        "developer-tools",
+        "infer-schema",
+        "json",
+        "json-schema",
+        "llm",
+        "pydantic",
+        "structured-output",
+        "typeddict"
+      ],
+      "install": "claude mcp add schema-guess-lite -- uvx schema-guess-lite mcp",
+      "use_when": "Make a JSON Schema from this sample JSON."
     }
   }
 }
