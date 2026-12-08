@@ -17,7 +17,7 @@
 
 Free tool that turns sample JSON, JSON Lines or CSV into a JSON Schema, Pydantic classes and TypedDict classes.
 
-Need more than 50 records, or TypeScript, Zod, a strict schema for AI tool calls, or a drift report? See the pay-per-use version: **[JSON Schema generator](https://tidybytetools.com/tools/json-schema-generator/)**.
+Need more than 50 records, or TypeScript, Zod, a strict schema for AI tool calls, or a drift report? See the pay-per-use version: **[JSON Schema generator](https://tidybytetools.com/tools/json-schema-generator/?utm_source=github&utm_medium=readme&utm_campaign=schema-guess-lite)**.
 
 ## Example
 
@@ -101,7 +101,7 @@ Example config for Claude Desktop or Cursor:
 
 ## What the free tier does and does not do
 
-| | Free (this tool) | Pay per use ([Apify](https://tidybytetools.com/tools/json-schema-generator/)) |
+| | Free (this tool) | Pay per use ([Apify](https://tidybytetools.com/tools/json-schema-generator/?utm_source=github&utm_medium=readme&utm_campaign=schema-guess-lite)) |
 |---|---|---|
 | Records read | first 50 | up to 500,000, from files, links or datasets |
 | JSON Schema, Pydantic, TypedDict | yes | yes |
@@ -126,6 +126,6 @@ Example config for Claude Desktop or Cursor:
 
 ## Links
 
-- Website: [tidybytetools.com/tools/json-schema-generator](https://tidybytetools.com/tools/json-schema-generator/)
+- Website: [tidybytetools.com/tools/json-schema-generator](https://tidybytetools.com/tools/json-schema-generator/?utm_source=github&utm_medium=readme&utm_campaign=schema-guess-lite)
 - Source and issues: [github.com/tidybytetools/schema-guess-lite](https://github.com/tidybytetools/schema-guess-lite)
 - More free tools: [github.com/tidybytetools](https://github.com/tidybytetools)
