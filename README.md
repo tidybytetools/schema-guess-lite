@@ -9,6 +9,9 @@
 
 # schema-guess-lite
 
+**Install in Claude Code:** `claude mcp add schema-guess-lite -- uvx schema-guess-lite mcp`  
+**Use it when you ask:** "Make a JSON Schema from this sample JSON."
+
 [![Tests](https://github.com/tidybytetools/schema-guess-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/schema-guess-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/schema-guess-lite/blob/main/LICENSE)
 
