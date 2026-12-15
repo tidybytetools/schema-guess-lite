@@ -14,7 +14,7 @@
 
 **One-line install:** `pipx install schema-guess-lite` (or `pip install schema-guess-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
 
-**Install in Claude Code:** `claude mcp add schema-guess-lite -- uvx schema-guess-lite mcp`  
+**Install in Claude Code:** `claude mcp add schema-guess-lite -- uvx --from "schema-guess-lite[mcp]" schema-guess-lite-mcp`  
 **Use it when you ask:** "Make a JSON Schema from this sample JSON."
 
 [![Tests](https://github.com/tidybytetools/schema-guess-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/schema-guess-lite/actions/workflows/tests.yml)
@@ -72,6 +72,12 @@ Also searched as: json to json schema, json to pydantic model, generate schema f
 pip install schema-guess-lite
 ```
 
+The basic install is small. The MCP server for your AI app is optional and needs the `mcp` extra, which pulls in a bigger package:
+
+```
+pip install "schema-guess-lite[mcp]"
+```
+
 Not on PyPI yet? Install from GitHub: `pip install git+https://github.com/tidybytetools/schema-guess-lite`
 
 ## Use it
@@ -94,14 +100,14 @@ r["jsonSchema"], r["pydantic"], r["typedDict"]
 
 ## For AI agents (MCP)
 
-Start the MCP server with `uvx schema-guess-lite mcp`. Two tools:
+Start the MCP server with `uvx --from "schema-guess-lite[mcp]" schema-guess-lite-mcp`. Two tools:
 - `guess_schema` (read only): sample text or a file path in, schema and code out.
 - `save_schema_files`: writes the three files into a folder you name.
 
 Example config for Claude Desktop or Cursor:
 
 ```json
-{"mcpServers": {"schema-guess-lite": {"command": "uvx", "args": ["schema-guess-lite", "mcp"]}}}
+{"mcpServers": {"schema-guess-lite": {"command": "uvx", "args": ["--from", "schema-guess-lite[mcp]", "schema-guess-lite-mcp"]}}}
 ```
 
 ## What the free tier does and does not do

@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://tidybytetools.com/tools/json-schema-generator/",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "icons": [
     {
       "src": "https://tidybytetools.com/assets/img/mark-512.png",
@@ -23,7 +23,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "schema-guess-lite",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
@@ -33,6 +33,13 @@
           "type": "positional",
           "value": "mcp",
           "description": "Starts the MCP server instead of the command-line tool."
+        }
+      ],
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "--with",
+          "value": "mcp>=1.10,<2"
         }
       ]
     }
@@ -54,7 +61,7 @@
         "structured-output",
         "typeddict"
       ],
-      "install": "claude mcp add schema-guess-lite -- uvx schema-guess-lite mcp",
+      "install": "claude mcp add schema-guess-lite -- uvx --from \"schema-guess-lite[mcp]\" schema-guess-lite-mcp",
       "use_when": "Make a JSON Schema from this sample JSON."
     }
   }

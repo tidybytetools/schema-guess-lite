@@ -15,7 +15,7 @@ import keyword
 import re
 from collections import OrderedDict
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 PRO_URL = "https://tidybytetools.com/tools/json-schema-generator/"
 MAX_RECORDS = 50
 
@@ -670,14 +670,22 @@ def save_files(result, stem):
     return out
 
 
+MCP_HELP = 'The MCP server needs the optional "mcp" package. Install it with:  pip install "schema-guess-lite[mcp]"'
+
+
 def run_mcp():
     try:
         import schema_guess_lite_mcp
     except ImportError as e:
-        print(f"error: the MCP server needs the mcp package ({e}). Run: pip install schema-guess-lite", file=sys.stderr)
+        print(f"error: {MCP_HELP}\n({e})", file=sys.stderr)
         return 1
     schema_guess_lite_mcp.main()
     return 0
+
+
+def mcp_main():
+    """Entry point for the schema-guess-lite-mcp command: a friendly message if the mcp extra is missing."""
+    return run_mcp()
 
 
 def main(argv=None):
