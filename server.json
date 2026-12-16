@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.tidybytetools/schema-guess-lite",
+  "name": "com.tidybytetools/schema-guess-lite",
   "title": "schema-guess-lite",
   "description": "Free sample data to JSON Schema. Use it when you ask: Make a JSON Schema from this sample JSON.",
   "repository": {
